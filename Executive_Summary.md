@@ -3,6 +3,16 @@
 **Role Target:** Business Analyst II – AMZ9666.8, Payment Risk Support (VAR) | Seattle, WA  
 **Warehouse:** `driiiportfolio.payment_risk_dw` | **Dataset Horizon:** `2025-10-01` to `2026-03-31` (Seed `42`)
 
+
+---
+
+**Business Analyst II:** **Daniel Rodriguez III**
+
+**Date:** December 28, 2026
+
+---
+
+
 ## Headline Recommendation
 
 Lower the automated payment-block score threshold from **`0.500`** to **`0.300`**, paired with targeted 24-hour velocity-burst review rules on `gift_card` and `electronics` orders. Across 250,000 simulated transactions (**\$29.70M** GMV), this shift captures an additional **+\$40,036.20 (+89.1%)** in net economic value over the current baseline while keeping the Prime false-positive rate at **0.301%** — more than **8× below** the **2.50%** Sev-1 guardrail.
