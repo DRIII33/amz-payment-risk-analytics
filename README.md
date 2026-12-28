@@ -1,13 +1,20 @@
 # Amazon Payment Risk Support (VAR) — Analytics & Decisioning Portfolio
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1UrvxpFUXnXmIyuwcyj0zzTnLVCP1FPDj)
+---
+
+# **Business Analyst II:** **Daniel Rodriguez III**
+
+# **Date:** December 28, 2026
+---
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1lVNjgvZfWrf8XQu-qXzqSRpVLk2QnSA8)
 
 End-to-end payment risk analytics warehouse, automated data quality gate, calibrated ML threshold optimizer, and Weekly Business Review (WBR) reporting suite tailored for **Amazon Business Analyst II – AMZ9666.8 (Seattle, WA)**.
 
 * **Cloud Warehouse:** Google BigQuery (`driiiportfolio.payment_risk_dw`)
 * **Live Looker Studio Dashboard:** `[Looker Studio Live Link]` *(replace with public Viewer URL)*
 * **LinkedIn MP4 Walkthrough:** `[LinkedIn / MP4 Walkthrough Link]` *(add post URL or `assets/looker_wbr_walkthrough.mp4` if < 50 MB)*
-* **Colab Walkthrough:** [Open in Google Colab](https://colab.research.google.com/drive/1UrvxpFUXnXmIyuwcyj0zzTnLVCP1FPDj)
+* **Colab Walkthrough:** [Open in Google Colab](https://colab.research.google.com/drive/1lVNjgvZfWrf8XQu-qXzqSRpVLk2QnSA8)
 
 ## Key Verified Metrics (Seed `42`, `2025-10-01` – `2026-03-31`)
 
